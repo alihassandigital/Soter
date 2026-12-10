@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Chai Chowk - Pakistani chai, nashta and street food. Order or book a table on WhatsApp.">
+<title>Chai Chowk | Pakistani Café</title>
+<style>
+:root{--t:#3b1f12;--a:#f2b632;--c:#fff7e8;--r:#b8321f;--g:#2f6b45;--l:#ecd9b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--c);color:var(--t);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.w{width:min(1100px,92%);margin:auto}.top{background:var(--t);color:#fff;text-align:center;font-size:12px;padding:8px}
+header{position:sticky;top:0;z-index:20;background:#fffbf2;border-bottom:1px solid var(--l)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font:800 21px Georgia,serif}.logo b{color:var(--r)}nav{display:flex;gap:20px;font-size:14px;font-weight:600}
+.lang{border:1px solid var(--t);background:none;border-radius:20px;padding:6px 12px;font-weight:700;font-size:12px}
+.btn{background:var(--a);color:var(--t);border:0;border-radius:30px;padding:12px 22px;font-weight:800;display:inline-block}.btn.d{background:var(--t);color:#fff}
+.hero{padding:60px 0;background:radial-gradient(circle at 85% 25%,#f9d77a,transparent 40%),linear-gradient(120deg,#fff7e8,#fde9c2)}
+.hg{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.eb{font-size:11px;letter-spacing:.2em;font-weight:800;color:var(--r)}
+h1{font:800 clamp(38px,6vw,64px)/1.05 Georgia,serif;margin:12px 0}h1 em{color:var(--r)}
+.hero p{max-width:480px;color:#6b4a38}.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.cup{font-size:150px;text-align:center;filter:drop-shadow(0 20px 20px #3b1f1233)}
+.tick{background:var(--t);color:var(--a);font-weight:800;font-size:13px;letter-spacing:.15em;padding:12px;text-align:center;overflow:hidden;white-space:nowrap}
+section{padding:56px 0}h2{font:800 clamp(28px,4vw,40px) Georgia,serif;margin:6px 0 20px}
+.fl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.fl button{border:1px solid var(--l);background:#fff;border-radius:20px;padding:8px 15px;font-size:13px;font-weight:600}
+.fl button.on{background:var(--t);color:#fff;border-color:var(--t)}
+.mg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid var(--l);border-radius:16px;overflow:hidden}
+.em{height:110px;display:grid;place-items:center;font-size:56px;background:linear-gradient(135deg,#fde9c2,#f9d77a);position:relative}
+.tg{position:absolute;top:10px;left:10px;background:var(--t);color:#fff;font:800 9px system-ui;letter-spacing:.1em;padding:4px 8px;border-radius:12px}
+.ci{padding:14px}.ci h3{margin:0 0 4px;font-size:18px}.ci p{margin:0;font-size:13px;color:#7a5a47}
+.cb{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.cb b{color:var(--r)}
+.add{background:var(--a);border:0;border-radius:20px;padding:7px 14px;font-weight:800;font-size:13px}
+.q{display:flex;align-items:center;gap:10px;background:var(--t);color:#fff;border-radius:20px;padding:3px 6px;font-weight:700}.q button{background:none;border:0;color:#fff;font-size:18px;width:26px}
+.alt{background:#fff}.two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.fm{background:var(--c);border:1px solid var(--l);border-radius:16px;padding:20px}.fm label,.mb label{display:block;font-size:12px;font-weight:700;margin:10px 0 4px}
+input,select,textarea{width:100%;border:1px solid var(--l);background:#fff;border-radius:10px;padding:10px 12px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.out{white-space:pre-wrap;background:#f4f0e6;border-radius:10px;padding:10px;font-size:12px;margin-top:12px;display:none}
+.pg{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.pc{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px}
+.pc h3{margin:0 0 6px}.pr{display:flex;align-items:center;gap:8px;border-top:1px solid #f2e8d2;padding:7px 0;font-size:13px}.pr span{color:#8a6a55;min-width:90px}.pr code{flex:1;word-break:break-all}
+.cp{border:1px solid var(--l);background:#fff;border-radius:16px;padding:4px 10px;font-size:11px;font-weight:700}
+details{background:#fff;border:1px solid var(--l);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}details p{margin:8px 0 0;font-size:14px;color:#6b4a38}
+.vc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.vc div{background:var(--t);color:#fff;border-radius:14px;padding:18px}.vc span{display:block;font-size:11px;letter-spacing:.15em;color:var(--a);margin-bottom:4px}
+footer{background:#24120a;color:#d9c3a5;text-align:center;padding:26px;font-size:12px}
+.pill{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--t);color:#fff;border:0;border-radius:30px;padding:13px 22px;font-weight:800;display:none;gap:8px;z-index:30;box-shadow:0 10px 30px #0004}
+.m{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;padding:14px;z-index:50}.m.s{display:flex}
+.mb{background:#fff;border-radius:16px;width:min(520px,100%);max-height:92vh;overflow:auto;padding:20px}
+.mh{display:flex;justify-content:space-between;align-items:center}.mh h3{margin:0;font:800 24px Georgia,serif}.x{border:0;background:#f4e8d0;border-radius:50%;width:32px;height:32px;font-size:18px}
+.li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #f2e8d2;font-size:14px}.tot{font-weight:800;text-align:right;margin:10px 0}
+.tt{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:var(--g);color:#fff;border-radius:20px;padding:9px 16px;font-size:12px;z-index:60;display:none}
+@media(max-width:760px){nav{display:none}.hg,.two,.vc,.pg{grid-template-columns:1fr}.mg{grid-template-columns:1fr 1fr}.cup{font-size:90px}}
+@media(max-width:480px){.mg{grid-template-columns:1fr}}
+</style></head><body>
+<div class="top">Fresh chai. Desi vibes. Apni mehfil. · Open daily 9 AM – 12 AM</div>
+<header><div class="w nav"><a class="logo" href="#">CHAI <b>CHOWK</b></a>
+<nav><a href="#menu" data-u="مینو">Menu</a><a href="#book" data-u="میز بک کریں">Book a Table</a><a href="#pay" data-u="ادائیگی">Payments</a><a href="#faq" data-u="سوالات">FAQ</a></nav>
+<div style="display:flex;gap:8px;align-items:center"><button class="lang" id="lg" onclick="setLang()">اردو</button><a class="btn" href="#menu" data-u="ابھی آرڈر کریں">Order now</a></div></div></header>
+<main>
+<section class="hero"><div class="w hg"><div><div class="eb">A LITTLE TASTE OF PAKISTAN</div>
+<h1 data-u="چائے پہ <em>چرچا</em> ہو جائے">Chai pe <em>charcha</em> ho jaye.</h1>
+<p data-u="کڑک دودھ پتی سے لے کر مزیدار اسٹریٹ فوڈ تک، اپنوں کے ساتھ آئیں اور محفل جمائیں۔">From karak doodh patti to sizzling street-food favourites. Order online or book a table in a minute, straight on WhatsApp.</p>
+<div class="acts"><a class="btn" href="#menu" data-u="مینو دیکھیں">Explore the menu</a><a class="btn d" href="#book" data-u="میز بک کریں">Book a table</a></div></div>
+<div class="cup">☕</div></div></section>
+<div class="tick">DOODH PATTI ✳ PARATHA ✳ BUN KEBAB ✳ DESI NASHTA ✳ BIRYANI ✳ LASSI ✳ DOODH PATTI ✳ PARATHA ✳ BUN KEBAB</div>
+<section id="menu"><div class="w"><div class="eb">STRAIGHT FROM OUR KITCHEN</div><h2 data-u="مینو کا سین">Menu ka scene</h2>
+<div class="fl" id="fl"></div><div class="mg" id="mg"></div></div></section>
+<section class="alt" id="book"><div class="w two"><div><div class="eb">YOUR TABLE IS WAITING</div><h2 data-u="محفل جمائیں؟">Mehfil jamayein?</h2>
+<p>Family breakfast, friends' catch-up or a chai date? Send a request and we confirm on WhatsApp with a reference number. Walk-ins are always welcome, subject to availability.</p></div>
+<form class="fm" onsubmit="book(event)"><div class="row"><div><label>Name</label><input id="bn" required></div><div><label>Phone</label><input id="bp" type="tel" required placeholder="03XX-XXXXXXX"></div></div>
+<div class="row"><div><label>Date</label><input id="bd" type="date" required></div><div><label>Time</label><select id="bt"><option>10:00 AM</option><option>12:00 PM</option><option>3:00 PM</option><option>6:00 PM</option><option>8:00 PM</option><option>10:00 PM</option></select></div></div>
+<label>Guests</label><select id="bg"><option>2 guests</option><option>3-4 guests</option><option>5-6 guests</option><option>7+ guests</option></select>
+<label>Note (optional)</label><input id="bx" placeholder="Birthday, high chair, window seat...">
+<button class="btn d" style="width:100%;margin-top:14px">Send request on WhatsApp</button><div class="out" id="bo"></div></form></div></section>
+<section id="pay"><div class="w"><div class="eb">SAFE &amp; SIMPLE</div><h2 data-u="ادائیگی کے طریقے">Payment methods</h2>
+<p>Pay for delivery or pickup orders with any method below, then send the screenshot on WhatsApp. Dine-in guests can pay at the table.</p><div class="pg" id="pg"></div></div></section>
+<section class="alt" id="faq"><div class="w"><div class="eb">GOOD TO KNOW</div><h2 data-u="عام سوالات">Common questions</h2>
+<details><summary>Do you deliver?</summary><p>Yes, within our delivery area. Choose Delivery when you order and add your address. The delivery charge is confirmed on WhatsApp.</p></details>
+<details><summary>How long does an order take?</summary><p>Usually 20 to 35 minutes. Busy evenings can take a little longer, and we will tell you on WhatsApp.</p></details>
+<details><summary>Do I need to pay in advance?</summary><p>Cash on delivery and pay at the table are fine. For large orders we may ask for an advance through JazzCash, Easypaisa or bank transfer.</p></details>
+<details><summary>Can I cancel a table booking?</summary><p>Yes. Message us on WhatsApp with your reference number at least 2 hours before your booking.</p></details></div></section>
+<section id="visit"><div class="w"><div class="eb">DROP BY FOR A CUP</div><h2 data-u="چوک پر ملتے ہیں">Milte hain Chowk par.</h2>
+<div class="vc"><div><span>FIND US</span><b>Main Boulevard, Gulberg, Lahore</b></div><div><span>CALL US</span><b>+92 300 123 4567</b></div><div><span>OPENING HOURS</span><b>Daily · 9 AM – 12 AM</b></div></div></div></section>
+</main>
+<footer>© <span id="yr"></span> Chai Chowk · Apni chai. Apni mehfil. Apna Chowk.</footer>
+<button class="pill" id="pill" onclick="openCart()"></button>
+<div class="m" id="cm" onclick="if(event.target===this)closeCart()"><div class="mb"><div class="mh"><h3>Your order</h3><button class="x" onclick="closeCart()">×</button></div>
+<div id="cl"></div><div class="tot" id="ct"></div>
+<form onsubmit="order(event)"><div class="row"><div><label>Name</label><input id="on" required></div><div><label>Phone</label><input id="op" type="tel" required></div></div>
+<div class="row"><div><label>Order type</label><select id="oy" onchange="document.getElementById('oa').style.display=this.value=='Delivery'?'block':'none'"><option>Dine-in</option><option>Pickup</option><option>Delivery</option></select></div>
+<div><label>Payment</label><select id="opm"><option>Cash</option><option>JazzCash</option><option>Easypaisa</option><option>Bank transfer</option></select></div></div>
+<div id="oa" style="display:none"><label>Delivery address</label><textarea id="oad" rows="2"></textarea></div>
+<button class="btn d" style="width:100%;margin-top:14px">Send order on WhatsApp</button><div class="out" id="oo"></div></form></div></div>
+<div class="tt" id="tt"></div>
+<script>
+/* EDIT THESE: your WhatsApp number (country code, no + or spaces) and your payment details */
+const WA="923XXXXXXXXX";
+const PAY=[["JazzCash","📱",[["Account title","YOUR NAME"],["Mobile number","03XX-XXXXXXX"]]],["Easypaisa","📲",[["Account title","YOUR NAME"],["Mobile number","03XX-XXXXXXX"]]],["Bank transfer","🏦",[["Bank","YOUR BANK"],["Account title","YOUR NAME"],["IBAN","PK00XXXX0000000000000000"]]],["Cash","💵",[["Where","On delivery, pickup or at the table"]]]];
+/* category, emoji, name, Urdu name, description, price (Rs.), tag */
+const M=[["chai","☕","Classic Doodh Patti","کلاسک دودھ پتی","Strong, creamy desi chai.",220,"BESTSELLER"],["chai","🍵","Kashmiri Chai","کشمیری چائے","Pink chai with crushed nuts.",280,""],["chai","🥤","Cold Coffee","کولڈ کافی","Chilled, creamy and chocolatey.",420,"COOL DOWN"],["chai","🥛","Sweet Lassi","میٹھی لسی","Thick, chilled and topped with malai.",260,""],
+["breakfast","🍳","Anda Paratha","انڈا پراٹھا","Flaky paratha with masala egg.",380,"DESI FAVOURITE"],["breakfast","🫓","Halwa Puri Platter","حلوہ پوری","Puri, halwa and spicy channay.",480,"WEEKEND MOOD"],["breakfast","🍲","Chana Nashta","چنا ناشتہ","Spicy chickpeas with naan.",350,""],
+["street","🍔","Chatpata Bun Kebab","چٹ پٹا بن کباب","Shami, chutney, onion and a soft bun.",320,"STREET CLASSIC"],["street","🥟","Samosa Chaat","سموسہ چاٹ","Crushed samosa, dahi and imli.",300,""],["street","🌯","Chicken Paratha Roll","چکن پراٹھا رول","Grilled chicken, chutney, crisp paratha.",400,""],
+["mains","🍛","Chicken Biryani","چکن بریانی","Fragrant rice, tender chicken, raita.",520,"FULL ON FLAVOUR"],["mains","🥘","Daal Chawal","دال چاول","Tarka daal, steamed rice and salad.",380,""]];
+const CATS=[["all","All favourites","سب"],["chai","Chai & drinks","چائے اور مشروبات"],["breakfast","Nashta","ناشتہ"],["street","Street food","اسٹریٹ فوڈ"],["mains","Desi mains","دیسی کھانے"]];
+let f="all",c={},lang="en";const $=id=>document.getElementById(id),U=()=>lang=="ur";
+function cats(){$("fl").innerHTML=CATS.map(k=>`<button class="${f==k[0]?"on":""}" onclick="f='${k[0]}';cats();menu()">${U()?k[2]:k[1]}</button>`).join("")}
+function menu(){$("mg").innerHTML=M.map((m,i)=>f!="all"&&m[0]!=f?"":`<article class="card"><div class="em">${m[1]}${m[6]?`<span class="tg">${m[6]}</span>`:""}</div><div class="ci"><h3>${U()?m[3]:m[2]}</h3><p>${m[4]}</p><div class="cb"><b>Rs. ${m[5]}</b>${c[i]?`<span class="q"><button onclick="ch(${i},-1)">−</button>${c[i]}<button onclick="ch(${i},1)">+</button></span>`:`<button class="add" onclick="ch(${i},1)">${U()?"شامل کریں":"Add +"}</button>`}</div></div></article>`).join("")}
+function tot(){let n=0,t=0;for(const i in c){n+=c[i];t+=c[i]*M[i][5]}return[n,t]}
+function ch(i,d){c[i]=(c[i]||0)+d;if(c[i]<=0)delete c[i];menu();bar();if($("cm").classList.contains("s"))list()}
+function bar(){const[n,t]=tot(),p=$("pill");p.style.display=n?"flex":"none";p.textContent="🛍 "+n+(U()?" آئٹم · Rs. ":" items · Rs. ")+t.toLocaleString()+(U()?" · آرڈر دیکھیں":" · View order")}
+function list(){const[n,t]=tot();if(!n){closeCart();return}$("cl").innerHTML=Object.keys(c).map(i=>`<div class="li"><span>${M[i][2]}</span><span class="q"><button onclick="ch(${i},-1)">−</button>${c[i]}<button onclick="ch(${i},1)">+</button></span><b>Rs. ${(c[i]*M[i][5]).toLocaleString()}</b></div>`).join("");$("ct").textContent="Total: Rs. "+t.toLocaleString()+" (delivery charge extra)"}
+function openCart(){list();$("cm").classList.add("s")}function closeCart(){$("cm").classList.remove("s")}
+function tt(m){const e=$("tt");e.textContent=m;e.style.display="block";setTimeout(()=>e.style.display="none",2800)}
+function send(msg,out){if(/X/.test(WA)){const o=$(out);o.style.display="block";o.textContent="Demo mode. Add your WhatsApp number in the code and this message opens in WhatsApp:\n\n"+msg;return}window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank")}
+function order(e){e.preventDefault();const r="CC-"+Math.floor(10000+Math.random()*90000),ty=$("oy").value;let m="New order "+r+"\n";Object.keys(c).forEach(i=>m+="- "+M[i][2]+" x"+c[i]+" = Rs. "+c[i]*M[i][5]+"\n");m+="Total: Rs. "+tot()[1]+"\nType: "+ty+(ty=="Delivery"?"\nAddress: "+$("oad").value:"")+"\nPayment: "+$("opm").value+"\nName: "+$("on").value+"\nPhone: "+$("op").value;send(m,"oo")}
+function book(e){e.preventDefault();const r="CB-"+Math.floor(10000+Math.random()*90000);send("Table request "+r+"\nName: "+$("bn").value+"\nPhone: "+$("bp").value+"\nDate: "+$("bd").value+"\nTime: "+$("bt").value+"\nGuests: "+$("bg").value+($("bx").value?"\nNote: "+$("bx").value:""),"bo")}
+$("pg").innerHTML=PAY.map(p=>`<div class="pc"><h3>${p[1]} ${p[0]}</h3>${p[2].map(l=>`<div class="pr"><span>${l[0]}</span><code>${l[1]}</code>${p[0]=="Cash"?"":`<button class="cp" onclick="cp('${l[1]}')">Copy</button>`}</div>`).join("")}</div>`).join("");
+function cp(t){try{navigator.clipboard.writeText(t).then(()=>tt("Copied")).catch(()=>tt("Select and copy manually"))}catch(e){tt("Select and copy manually")}}
+function setLang(){lang=U()?"en":"ur";document.documentElement.dir=U()?"rtl":"ltr";document.querySelectorAll("[data-u]").forEach(e=>{if(!e.dataset.e)e.dataset.e=e.innerHTML;e.innerHTML=U()?e.dataset.u:e.dataset.e});$("lg").textContent=U()?"English":"اردو";cats();menu();bar()}
+$("bd").min=new Date().toISOString().slice(0,10);$("yr").textContent=new Date().getFullYear();cats();menu();
+</script></body></html>
