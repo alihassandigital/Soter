@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brandly | Logo &amp; Brand Name Studio</title>
+<style>
+:root{--ink:#1f1b3a;--mu:#6b6890;--ln:#ece8fb;--g:linear-gradient(120deg,#7c3aed,#ec4899 55%,#f97316)}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:14px;background:linear-gradient(135deg,#fdf2ff,#eef2ff 45%,#ecfeff)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}.w{width:min(1180px,94%);margin:auto}
+.top{background:var(--g);color:#fff;padding:14px 0 34px}.top .w:first-child{display:flex;justify-content:space-between;align-items:center}
+.lg{font:800 24px Georgia,serif}.lg span{color:#fde68a}.top button{background:#ffffff33;border:1px solid #ffffff66;color:#fff;border-radius:20px;padding:7px 14px;font-weight:700;font-size:12px}
+.hero{padding-top:22px}.hero small{letter-spacing:.2em;font-weight:800;font-size:11px;opacity:.9}.hero h1{font:800 clamp(32px,5vw,54px)/1.08 Georgia,serif;margin:8px 0}.hero em{color:#fde68a}.hero p{margin:0;max-width:560px;opacity:.92}
+.g{display:grid;grid-template-columns:420px 1fr;gap:20px;margin-top:-18px;padding-bottom:30px;align-items:start}
+.card{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:20px;position:relative;box-shadow:0 14px 40px #7c3aed14;margin-bottom:16px}.card:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;border-radius:18px 18px 0 0;background:var(--g)}
+.step{display:inline-block;color:#fff;font-weight:800;font-size:10px;letter-spacing:.14em;border-radius:12px;padding:3px 10px}.s1{background:#7c3aed}.s2{background:#ec4899}.s3{background:#f97316}.s4{background:#0ea5e9}
+h2{font:700 22px Georgia,serif;margin:8px 0 6px}label{display:block;font-size:12px;font-weight:700;margin:11px 0 4px;color:#47427a}
+input,select,textarea{width:100%;border:1.5px solid var(--ln);border-radius:10px;padding:9px 11px;background:#fff}input:focus,select:focus,textarea:focus{outline:none;border-color:#a78bfa;box-shadow:0 0 0 3px #ede9fe}input[type=color]{padding:2px;height:38px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.ck{display:flex;gap:8px;align-items:center;font-weight:600}.ck input{width:auto}
+.pri{width:100%;margin-top:14px;border:0;border-radius:12px;padding:13px;color:#fff;font-weight:800;background:var(--g);box-shadow:0 10px 24px #ec489944}.sec{border:1.5px solid #c4b5fd;background:#f5f3ff;color:#6d28d9;border-radius:10px;padding:8px 14px;font-weight:700;margin-top:8px}
+hr{border:0;border-top:1px dashed #d8d2f5;margin:20px 0}.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.seg button{border:1.5px solid var(--ln);background:#fff;border-radius:10px;padding:8px 2px;font-weight:700;font-size:12px}.seg button.on{background:#7c3aed;color:#fff;border-color:#7c3aed}
+.pal{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}.pal button{aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--ln)}.pal button.on{box-shadow:0 0 0 3px #7c3aed}
+.pv{border-radius:14px;padding:10px;margin-top:12px;background:repeating-conic-gradient(#f1eefc 0 25%,#fff 0 50%) 0 0/16px 16px}.pv svg{display:block;width:100%;height:auto}
+.dls{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.dls button{border:0;border-radius:10px;padding:10px 14px;color:#fff;font-weight:700;font-size:12px}.dls button:nth-child(1){background:#7c3aed}.dls button:nth-child(2){background:#ec4899}.dls button:nth-child(3){background:#f97316}.dls button:nth-child(4){background:#0ea5e9}
+.nh{display:flex;justify-content:space-between;align-items:center;gap:10px}.nl{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.ch{display:flex;align-items:center;border-radius:12px;border:1.5px solid;overflow:hidden}.ch button:first-child{flex:1;text-align:start;border:0;background:none;padding:10px 12px;font-weight:700;font-size:15px}.ch .st{border:0;background:none;font-size:18px;padding:6px 10px}
+.c0{background:#f5f3ff;border-color:#c4b5fd}.c1{background:#fdf2f8;border-color:#f9a8d4}.c2{background:#fff7ed;border-color:#fdba74}.c3{background:#ecfeff;border-color:#67e8f9}.c4{background:#f0fdf4;border-color:#86efac}.c5{background:#fefce8;border-color:#fde047}
+.fv{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.fv span{background:#fdf2f8;border:1.5px solid #f9a8d4;border-radius:20px;padding:5px 12px;font-weight:700;font-size:13px}.fv a{color:#0369a1;font-size:11px;margin-inline-start:6px}.fv b{cursor:pointer;color:#be185d;margin-inline-start:6px}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}.sw div{border-radius:10px;padding:16px 4px 6px;text-align:center;font:700 11px ui-monospace,Menlo,monospace;cursor:pointer;border:1px solid #0001}
+textarea.kit{font:12px ui-monospace,Menlo,monospace;resize:none}.mu{color:var(--mu);font-size:12px;margin:2px 0}
+.tt{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#1f1b3a;color:#fff;border-radius:20px;padding:10px 16px;font-size:12px;display:none;z-index:9}
+.g>*,.card{min-width:0}#out img{display:block}
+@media(max-width:900px){.g{grid-template-columns:minmax(0,1fr)}.nl{grid-template-columns:1fr}}
+</style></head><body>
+<header class="top"><div class="w"><div class="lg">✳ brandly<span>.</span></div><button id="rst">Reset</button></div>
+<div class="w hero"><small>✦ YOUR BRAND STARTS WITH AN IDEA</small><h1>Make your idea <em>unforgettable.</em></h1><p>Find a name, design a logo in your own colours and download it, all in one place.</p></div></header>
+<main class="w g">
+<section class="card"><span class="step s1">STEP 01</span><h2>Tell us about your brand</h2>
+<label>Brand name (type your own, or pick one from the ideas)</label><input id="bn" value="Lumora">
+<label>What is your brand about?</label><textarea id="desc" rows="2">A modern skincare brand focused on natural ingredients and everyday confidence</textarea>
+<div class="two"><div><label>Industry</label><select id="ind"><option value="beauty">Beauty &amp; skincare</option><option value="tech">Technology</option><option value="food">Food &amp; beverage</option><option value="fashion">Fashion</option><option value="fitness">Fitness &amp; wellness</option><option value="creative">Creative studio</option><option value="general">Other</option></select></div><div><label>Personality</label><select id="per"></select></div></div>
+<label>Keywords (optional)</label><input id="kw" value="glow, pure, fresh">
+<label class="ck"><input type="checkbox" id="ur" checked> Include Urdu-style names (Noor, Rang, Zaika...)</label>
+<button class="pri" id="gen">✦ Generate name ideas</button><hr>
+<span class="step s2">STEP 02</span><h2>Design your logo</h2>
+<label>Logo style</label><div class="seg" id="sty"></div><button class="sec" id="shuf">⟳ New symbol</button>
+<label>Colours</label><div class="pal" id="pal"></div>
+<div class="two"><div><label>Custom colour 1</label><input type="color" id="c1" value="#7c3aed"></div><div><label>Custom colour 2</label><input type="color" id="c2" value="#ec4899"></div></div>
+<div class="two"><div><label>Background</label><select id="bgm"><option value="pal">Palette</option><option value="white">White</option><option value="dark">Dark</option><option value="none">Transparent</option></select></div><div><label>Font</label><select id="fnt"></select></div></div>
+<label>Tagline (optional)</label><input id="tag"></section>
+<section><div class="card"><span class="step s3">LIVE PREVIEW</span><h2>Your logo</h2><div class="pv" id="pv"></div>
+<div class="dls"><button id="d1">↓ SVG</button><button id="d2">↓ PNG logo</button><button id="d3">↓ Profile picture</button><button id="d4">↓ Cover banner</button></div><div id="out"></div></div>
+<div class="card"><div class="nh"><div><span class="step s4">STEP 03</span><h2>Name ideas</h2></div><button class="sec" id="more" style="margin:0">↻ More ideas</button></div><p class="mu">Tap a name to use it. Tap ☆ to save it.</p><div class="nl" id="nl"></div>
+<p class="mu">Saved names</p><div class="fv" id="fv"></div><p class="mu">Check that the domain, social handles and trademark are free before you use a name.</p></div>
+<div class="card"><span class="step s1">BRAND KIT</span><h2>Your colours and font</h2><div class="sw" id="sw"></div><textarea class="kit" id="kit" rows="4" readonly></textarea><button class="sec" id="cpk">Copy brand kit</button></div></section></main>
+<div class="tt" id="tt"></div>
+<script>
+const $=id=>document.getElementById(id),X=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PAL=[["Violet Pink","#7c3aed","#ec4899","#fdf4ff","#1e1b4b"],["Sunset","#f97316","#ef4444","#fff7ed","#431407"],["Ocean","#0ea5e9","#6366f1","#f0f9ff","#0c4a6e"],["Forest","#10b981","#65a30d","#f0fdf4","#052e16"],["Gold","#f59e0b","#d97706","#fffbeb","#451a03"],["Berry","#be185d","#7c3aed","#fdf2f8","#500724"],["Teal","#14b8a6","#3b82f6","#f0fdfa","#134e4a"],["Midnight","#a78bfa","#38bdf8","#0f172a","#f8fafc"]];
+const FN=[["Modern Sans","'Trebuchet MS',Arial,sans-serif"],["Classic Serif","Georgia,'Times New Roman',serif"],["Bold Black","'Arial Black',Impact,sans-serif"],["Elegant","Palatino,'Palatino Linotype',Georgia,serif"],["Clean","Verdana,Geneva,sans-serif"],["Typewriter","'Courier New',monospace"],["Script","'Brush Script MT','Segoe Script',cursive"]];
+const PS=[["Modern & minimal",0,22,"modern"],["Bold & energetic",2,0,"bold"],["Elegant & premium",1,50,"elegant"],["Playful & friendly",0,40,"playful"],["Natural & calm",3,30,"natural"]];
+const STY=[["symbol","Symbol"],["horizontal","Side by side"],["monogram","Monogram"],["wordmark","Wordmark"]];
+const SY=[c=>`<circle cx="50" cy="50" r="20" fill="${c}"/>`+[0,1,2,3,4,5,6,7].map(i=>`<rect x="46" y="4" width="8" height="18" rx="4" fill="${c}" transform="rotate(${i*45} 50 50)"/>`).join(""),
+c=>`<path d="M50 6C88 28 88 72 50 94 12 72 12 28 50 6Z" fill="${c}"/><path d="M50 22V80" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`,
+c=>`<path d="M50 6C76 38 84 54 84 66a34 34 0 0 1-68 0c0-12 8-28 34-60Z" fill="${c}"/>`,
+c=>`<polygon points="50,6 62,38 96,38 68,58 79,92 50,72 21,92 32,58 4,38 38,38" fill="${c}"/>`,
+c=>`<polygon points="50,6 90,28 90,72 50,94 10,72 10,28" fill="${c}"/><polygon points="50,28 70,40 70,62 50,74 30,62 30,40" fill="#fff" opacity=".9"/>`,
+c=>`<polygon points="58,4 20,56 46,56 38,96 80,40 54,40" fill="${c}"/>`,
+c=>`<path d="M50 90C10 60 6 34 24 20c12-9 24-2 26 8 2-10 14-17 26-8 18 14 14 40-26 70Z" fill="${c}"/>`,
+c=>`<polygon points="2,88 36,26 54,58 68,38 98,88" fill="${c}"/><circle cx="76" cy="20" r="9" fill="${c}"/>`,
+c=>[0,1,2,3,4,5].map(i=>`<circle cx="50" cy="26" r="20" fill="${c}" opacity=".85" transform="rotate(${i*60} 50 50)"/>`).join("")+`<circle cx="50" cy="50" r="12" fill="#fff"/>`,
+c=>`<polygon points="50,4 96,50 50,96 4,50" fill="${c}"/><polygon points="50,26 74,50 50,74 26,50" fill="#fff" opacity=".9"/>`];
+const PRE={beauty:[["Lum","Glow","Pure","Velu","Aure","Sol","Nuv","Ela"],["ora","elle","ia","ine","essa","ique","ly","a"]],tech:[["Nex","Quant","Syn","Nova","Kly","Vex","Orb","Ax"],["ora","ify","ly","ix","ia","on","io","ware"]],food:[["Sav","Zest","Tast","Culi","Mors","Nour","Bite","Spi"],["ora","ly","ia","ful","ery","o","ista","ee"]],fashion:[["Aven","Mode","Vell","For","Lust","Elar","Mais","Cout"],["oir","a","ora","ique","elle","ia","ure","é"]],fitness:[["Mov","Vita","Kine","Rev","Thri","Cor","Aten","Ever"],["ana","loop","iq","iva","eon","ly","po","fit"]],creative:[["Mor","Fab","Kin","Mot","Ar","Mus","Good","Fra"],[" Studio"," Lab"," House"," Works","ify","ia"," Co"," Collective"]],general:[["Bright","Morr","North","Kind","Aster","Ever","Day","Nov"],["side","ow","star","red"," & Co","form","mark","ella"]]};
+const UR=["Noor","Rang","Zaika","Chamak","Khaas","Bazaar","Sitara","Mehfil","Khushboo","Shaan","Jashn","Tehzeeb","Roshan","Dilkash","Nayab","Aaina","Gulab","Kaarigar"];
+const IW={beauty:"Beauty",tech:"Tech",food:"Kitchen",fashion:"Studio",fitness:"Fit",creative:"Studio",general:"Co"};
+const PX={modern:["Form","Flux","Plain","Nuo"],bold:["Blaze","Surge","Titan","Roar"],elegant:["Maison","Belle","Aurum","Velvet"],playful:["Zippy","Sunny","Bloop","Giggly"],natural:["Terra","Willow","Bloom","River"]};
+const STOP="everyday natural about brand business company make made focused modern based their which where these those every other".split(" ");
+let S={style:"symbol",pal:0,custom:false,sym:0,font:0,rad:22},names=[],seen=new Set(),fav=[],tagEdited=false,tm,rt;
+const nm=()=>$("bn").value.trim()||"Your Brand",cap=s=>s?s[0].toUpperCase()+s.slice(1).toLowerCase():"",pick=a=>a[Math.floor(Math.random()*a.length)];
+function toast(m){const e=$("tt");e.textContent=m;e.style.display="block";clearTimeout(tm);tm=setTimeout(()=>e.style.display="none",2400)}
+function cols(){const p=PAL[S.pal],bm=$("bgm").value,c1=S.custom?$("c1").value:p[1],c2=S.custom?$("c2").value:p[2],bg=bm=="white"?"#ffffff":bm=="dark"?"#0f172a":bm=="none"?null:p[3],dark=bm=="dark"||(bm=="pal"&&S.pal==7);return{c1,c2,bg,tx:dark?"#f8fafc":(S.custom?"#1f2937":p[4])}}
+function grp(){const k=cols(),f=FN[S.font][1]+",Tahoma,sans-serif",n=nm(),L=Array.from(n).length||1,rtl=/[\u0600-\u06FF]/.test(n),tg=X($("tag").value.trim()),ls=rtl?"":' letter-spacing="2"',st=S.style;
+const w=n.split(/\s+/).filter(Boolean),ch=x=>Array.from(x)[0]||"",ini=X((w.length>1?ch(w[0])+ch(w[1]):ch(n)).toUpperCase()),fs=(wd,mx)=>Math.max(14,Math.min(mx,wd/(L*.6)));
+const sym=(x,y,s)=>`<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100">${SY[S.sym%SY.length]("url(#g)")}</svg>`;
+const mono=(x,y,s)=>`<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="${s*S.rad/100}" fill="url(#g)"/><text x="${x+s/2}" y="${y+s*.68}" text-anchor="middle" font-family="${f}" font-size="${s*.48}" font-weight="bold" fill="#fff">${ini}</text>`;
+const T=(x,y,sz,a,t,w)=>`<text x="${x}" y="${y}" text-anchor="${a}" font-family="${f}" font-size="${sz}" font-weight="${w}" fill="${k.tx}">${t}</text>`;
+const G=(x,y,a)=>tg?`<text x="${x}" y="${y}" text-anchor="${a}" font-family="Arial,Tahoma,sans-serif" font-size="10"${ls} fill="${k.tx}" opacity=".65">${tg}</text>`:"";
+if(st=="horizontal")return sym(36,98,84)+T(136,146,fs(250,34),"start",X(n),"bold")+G(136,172,"start");
+if(st=="wordmark")return T(210,140,fs(380,52),"middle",X(n),"bold")+`<rect x="170" y="156" width="80" height="5" rx="2.5" fill="url(#g)"/>`+G(210,188,"middle");
+return(st=="monogram"?mono(168,26,84):sym(168,28,84))+T(210,172,fs(380,40),"middle",X(n),"bold")+G(210,198,"middle")}
+function svgFor(w,h,round){const k=cols(),s=w==420?1:Math.min(w/420,h/280)*.85,bg=k.bg?`<rect width="${w}" height="${h}"${round?' rx="18"':""} fill="${k.bg}"/>`:"";return`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${k.c1}"/><stop offset="1" stop-color="${k.c2}"/></linearGradient></defs>${bg}<g transform="translate(${(w-420*s)/2} ${(h-280*s)/2}) scale(${s})">${grp()}</g></svg>`}
+function draw(){$("pv").innerHTML=svgFor(420,280,true);const k=cols(),f=FN[S.font][0],sw=[["Colour 1",k.c1,"#fff"],["Colour 2",k.c2,"#fff"],["Background",k.bg||"none","#222"],["Text",k.tx,"#fff"]];
+$("sw").innerHTML=sw.map(x=>`<div data-h="${X(x[1])}" style="background:${x[1]=="none"?"#eee":X(x[1])};color:${x[1]=="none"?"#222":x[2]}">${X(x[1])}<br><small style="font-weight:400">${x[0]}</small></div>`).join("");
+$("kit").value="Brand: "+nm()+"\nColours: "+sw.map(x=>x[0]+" "+x[1]).join(", ")+"\nFont: "+f+(($("tag").value.trim())?"\nTagline: "+$("tag").value.trim():"")}
+function ctrls(){$("sty").innerHTML=STY.map(s=>`<button data-s="${s[0]}" class="${S.style==s[0]?"on":""}">${s[1]}</button>`).join("");$("pal").innerHTML=PAL.map((p,i)=>`<button data-p="${i}" title="${p[0]}" class="${!S.custom&&S.pal==i?"on":""}" style="background:linear-gradient(135deg,${p[1]},${p[2]})"></button>`).join("");$("fnt").innerHTML=FN.map((f,i)=>`<option value="${i}"${S.font==i?" selected":""}>${f[0]}</option>`).join("")}
+function words(){const kw=$("kw").value.split(/[ ,]+/).filter(Boolean),ds=($("desc").value.toLowerCase().match(/[a-z]+/g)||[]).filter(w=>w.length>=5&&w.length<=8&&!STOP.includes(w));return[...new Set([...kw,...ds])].slice(0,8)}
+const VW=/[aeiouyé]/i,jn=(a,b)=>VW.test(a.slice(-1))&&VW.test(b[0])?a.slice(0,-1)+b:a+b;
+function gen(){const ind=$("ind").value,pre=PRE[ind][0],suf=PRE[ind][1],pk=PS[+$("per").value][3],w=words(),out=new Set();let t=0;
+const add=n=>{n=n.trim();if(n&&n.length<=22&&!seen.has(n))out.add(n)};
+while(out.size<12&&t++<500){const r=Math.random(),k0=w.length?pick(w):"",k=cap(k0);
+if(r<.3)add(jn(pick(pre),pick(suf)));
+else if(r<.5&&k0&&k0.length<=8)add(k0.length<=6?pick([jn(k,pick(suf)),"Pure "+k,k+"ly"]):pick(["Pure "+k,"The "+k+" Co"]));
+else if(r<.65)add(jn(pick(PX[pk]),pick(suf)));
+else if(r<.85&&$("ur").checked){const u=pick(UR);add(pick([u,u+" "+IW[ind],u.length<=5?jn(u,pick(["a","ly","ora"])):u]))}
+else add(jn(pick(pre),pick(suf)))}
+if(out.size<6)seen.clear();names=[...out];names.forEach(n=>seen.add(n));drawNames()}
+function drawNames(){$("nl").innerHTML=names.map((n,i)=>`<div class="ch c${i%6}"><button data-n="${i}">${X(n)}</button><button class="st" data-f="${i}" title="Save">${fav.includes(n)?"★":"☆"}</button></div>`).join("");
+$("fv").innerHTML=fav.length?fav.map((n,i)=>`<span>${X(n)}<a href="https://www.google.com/search?q=${encodeURIComponent(n+" brand")}" target="_blank" rel="noopener">Check ↗</a><b data-x="${i}">×</b></span>`).join(""):'<span class="mu" style="border:0;background:none;font-weight:400">Nothing saved yet</span>'}
+function sf(){try{localStorage.setItem("brandly_fav",JSON.stringify(fav))}catch(e){}}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-n],[data-f],[data-x],[data-s],[data-p],[data-h]");if(!b)return;const d=b.dataset;
+if(d.n!=null){$("bn").value=names[+d.n];draw();toast("Name applied to your logo")}
+else if(d.f!=null){const n=names[+d.f],i=fav.indexOf(n);i<0?fav.push(n):fav.splice(i,1);sf();drawNames()}
+else if(d.x!=null){fav.splice(+d.x,1);sf();drawNames()}
+else if(d.s){S.style=d.s;ctrls();draw()}
+else if(d.p!=null){S.pal=+d.p;S.custom=false;$("c1").value=PAL[S.pal][1];$("c2").value=PAL[S.pal][2];ctrls();draw()}
+else if(d.h){cp(d.h)}});
+function cp(t){try{navigator.clipboard.writeText(t).then(()=>toast("Copied "+t)).catch(()=>toast("Select and copy manually"))}catch(e){toast("Select and copy manually")}}
+$("cpk").onclick=()=>{const k=$("kit");k.select();let ok=false;try{ok=document.execCommand("copy")}catch(e){}ok?toast("Brand kit copied"):cp(k.value)};
+$("gen").onclick=()=>{if(!$("desc").value.trim()){toast("Describe your brand first");return}gen();toast("New name ideas ready")};$("more").onclick=()=>{gen()};
+$("shuf").onclick=()=>{S.sym=(S.sym+1)%SY.length;draw()};
+for(const id of["bn","tag","bgm"])$(id).addEventListener("input",()=>{if(id=="tag")tagEdited=true;draw()});
+$("fnt").onchange=e=>{S.font=+e.target.value;draw()};
+$("c1").oninput=$("c2").oninput=()=>{S.custom=true;ctrls();draw()};
+$("ind").onchange=()=>{if(!tagEdited)$("tag").value=$("ind").selectedOptions[0].text.toUpperCase();draw()};
+$("per").onchange=()=>{const p=PS[+$("per").value];S.font=p[1];S.rad=p[2];ctrls();draw()};
+function dl(href,suf){const a=document.createElement("a");a.href=href;a.download=(nm().toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g,"-").replace(/^-|-$/g,"")||"logo")+"-"+suf;document.body.appendChild(a);a.click();a.remove()}
+function fin(href,suf,fb){dl(href,suf);$("out").innerHTML='<p class="mu"><b>'+(fb?"Saved as SVG because PNG is not supported here. ":"")+'If nothing downloaded, press and hold the image below and choose Save image.</b></p><img src="'+href+'" alt="Your logo" style="max-width:100%;border-radius:10px;background:repeating-conic-gradient(#f1eefc 0 25%,#fff 0 50%) 0 0/16px 16px">';$("out").scrollIntoView({behavior:"smooth",block:"nearest"})}
+const sd=w=>"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(w);
+function png(w,h,pw,ph,suf){const src=sd(svgFor(w,h,w==420)),im=new Image();im.onload=()=>{try{const c=document.createElement("canvas");c.width=pw;c.height=ph;c.getContext("2d").drawImage(im,0,0,pw,ph);fin(c.toDataURL("image/png"),suf)}catch(e){fin(src,suf.replace(/png$/,"svg"),1)}};im.onerror=()=>fin(src,suf.replace(/png$/,"svg"),1);im.src=src}
+$("d1").onclick=()=>fin(sd(svgFor(420,280,true)),"logo.svg");$("d2").onclick=()=>png(420,280,1260,840,"logo.png");$("d3").onclick=()=>png(1080,1080,1080,1080,"profile.png");$("d4").onclick=()=>png(1500,500,1500,500,"cover.png");
+let rarm=false;$("rst").onclick=()=>{if(!rarm){rarm=true;$("rst").textContent="Tap again to reset";clearTimeout(rt);rt=setTimeout(()=>{rarm=false;$("rst").textContent="Reset"},3000);return}
+rarm=false;$("rst").textContent="Reset";S={style:"symbol",pal:0,custom:false,sym:0,font:0,rad:22};tagEdited=false;$("bn").value="Lumora";$("desc").value="A modern skincare brand focused on natural ingredients and everyday confidence";$("ind").value="beauty";$("per").value="0";$("kw").value="glow, pure, fresh";$("bgm").value="pal";$("tag").value="BEAUTY & SKINCARE";$("c1").value=PAL[0][1];$("c2").value=PAL[0][2];ctrls();gen();draw();toast("Studio reset")};
+$("per").innerHTML=PS.map((p,i)=>`<option value="${i}">${X(p[0])}</option>`).join("");$("tag").value="BEAUTY & SKINCARE";
+try{fav=JSON.parse(localStorage.getItem("brandly_fav"))||[]}catch(e){fav=[]}
+ctrls();gen();draw();
+</script></body></html>
