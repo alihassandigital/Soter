@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Medicare Family Clinic - consultations, check-ups and child wellness. Book an appointment on WhatsApp.">
+<title>Medicare | Family Clinic</title>
+<style>
+:root{--n:#12343b;--t:#0f766e;--m:#e6f4f1;--w:#f7fbfa;--l:#d3e8e3;--r:#b3402f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--w);color:var(--n);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.w{width:min(1100px,92%);margin:auto}.top{background:var(--n);color:#fff;text-align:center;font-size:12px;padding:8px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--l)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{font:800 22px Georgia,serif;display:flex;align-items:center;gap:8px}.logo i{background:var(--t);color:#fff;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-size:18px}.logo span{color:var(--t)}
+nav{display:flex;gap:20px;font-size:14px;font-weight:600}
+.lang{border:1px solid var(--n);background:none;border-radius:20px;padding:6px 12px;font-weight:700;font-size:12px}
+.btn{background:var(--t);color:#fff;border:0;border-radius:30px;padding:12px 22px;font-weight:700;display:inline-block}.btn.o{background:#fff;color:var(--t);border:1px solid var(--t)}.btn.g{background:#1f9d55}
+.hero{padding:60px 0;background:radial-gradient(circle at 85% 25%,#bfe5dd,transparent 42%),linear-gradient(120deg,#f7fbfa,#e6f4f1)}
+.hg{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.eb{font-size:11px;letter-spacing:.2em;font-weight:800;color:var(--t)}
+h1{font:700 clamp(36px,5.5vw,60px)/1.06 Georgia,serif;margin:12px 0}h1 em{color:var(--t)}
+.hero p{max-width:490px;color:#476067}.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.hc{background:#fff;border:1px solid var(--l);border-radius:20px;padding:22px;box-shadow:0 20px 50px #12343b14}.hc div{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #edf5f3}.hc div:last-child{border:0}.hc b{display:block}.hc small{color:#5b7479}.hc span{font-size:26px}
+section{padding:56px 0}h2{font:700 clamp(28px,4vw,40px) Georgia,serif;margin:6px 0 20px}
+.sg,.dg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.sc,.dc{background:#fff;border:1px solid var(--l);border-radius:16px;padding:18px}
+.sc .ic,.dc .av{width:48px;height:48px;border-radius:14px;background:var(--m);display:grid;place-items:center;font-size:24px;margin-bottom:10px}
+.sc h3,.dc h3{margin:0 0 4px;font-size:18px}.sc p{margin:0;font-size:13px;color:#5b7479}.fee{display:inline-block;margin-top:10px;background:var(--m);color:var(--t);font-weight:800;font-size:13px;border-radius:14px;padding:4px 12px}
+.dc small{color:var(--t);font-weight:800;letter-spacing:.08em;font-size:10px}.dc p{margin:6px 0;font-size:13px;color:#5b7479}
+.alt{background:#fff}.two{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.fm{background:var(--w);border:1px solid var(--l);border-radius:16px;padding:20px}.fm label{display:block;font-size:12px;font-weight:700;margin:10px 0 4px}
+input,select,textarea{width:100%;border:1px solid var(--l);background:#fff;border-radius:10px;padding:10px 12px}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.out{white-space:pre-wrap;background:#eef4f3;border-radius:10px;padding:10px;font-size:12px;margin-top:12px;display:none}
+.em{background:#fdecea;border:1px solid #f3c4bd;border-radius:12px;padding:12px 14px;font-size:13px;margin-top:16px}.em b{color:var(--r)}
+.pg{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.pc{background:#fff;border:1px solid var(--l);border-radius:14px;padding:16px}.pc h3{margin:0 0 6px}
+.pr{display:flex;align-items:center;gap:8px;border-top:1px solid #edf5f3;padding:7px 0;font-size:13px}.pr span{color:#5b7479;min-width:90px}.pr code{flex:1;word-break:break-all}
+.cp{border:1px solid var(--l);background:#fff;border-radius:16px;padding:4px 10px;font-size:11px;font-weight:700;color:var(--t)}
+details{background:#fff;border:1px solid var(--l);border-radius:12px;padding:14px 16px;margin-bottom:10px}summary{font-weight:700;cursor:pointer}details p{margin:8px 0 0;font-size:14px;color:#476067}
+.vc{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.vc div{background:var(--n);color:#fff;border-radius:14px;padding:18px}.vc span{display:block;font-size:11px;letter-spacing:.15em;color:#8fe0d2;margin-bottom:4px}.vc a{color:#8fe0d2;font-size:13px;font-weight:700}
+footer{background:#0b2227;color:#b9d2cf;text-align:center;padding:26px;font-size:12px}
+.fab{position:fixed;bottom:16px;right:16px;background:#1f9d55;color:#fff;border-radius:30px;padding:13px 20px;font-weight:800;z-index:30;box-shadow:0 10px 30px #0004;font-size:14px}
+.tt{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:var(--t);color:#fff;border-radius:20px;padding:9px 16px;font-size:12px;z-index:60;display:none}
+@media(max-width:760px){nav{display:none}.hg,.two,.vc,.pg,.sg,.dg{grid-template-columns:1fr}}
+</style></head><body>
+<div class="top" data-u="ہفتہ تا ہفتہ · صبح 9 سے شام 6 بجے · ہنگامی صورت میں قریبی ایمرجنسی سے رجوع کریں">Mon–Sat · 9 AM – 6 PM · In an emergency, go to the nearest emergency department</div>
+<header><div class="w nav"><a class="logo" href="#"><i>✚</i>medi<span>care</span></a>
+<nav><a href="#services" data-u="خدمات">Services</a><a href="#doctors" data-u="ڈاکٹرز">Doctors</a><a href="#pay" data-u="فیس">Fees</a><a href="#faq" data-u="سوالات">FAQ</a></nav>
+<div style="display:flex;gap:8px;align-items:center"><button class="lang" id="lg" onclick="setLang()">اردو</button><a class="btn" href="#book" data-u="اپائنٹمنٹ لیں">Book appointment</a></div></div></header>
+<main>
+<section class="hero"><div class="w hg"><div><div class="eb">CARE THAT PUTS YOU FIRST</div>
+<h1 data-u="آپ کی صحت، <em>ہماری ترجیح۔</em>">Your health.<br><em>Our priority.</em></h1>
+<p data-u="خاندان کے ہر فرد کے لیے مہربان اور محتاط علاج۔ واٹس ایپ پر ایک منٹ میں اپائنٹمنٹ بک کریں۔">Friendly, thoughtful healthcare for every stage of life. Book an appointment in a minute, straight on WhatsApp.</p>
+<div class="acts"><a class="btn" href="#book" data-u="اپائنٹمنٹ لیں">Book appointment</a><a class="btn o" href="tel:+920000000000" data-u="کلینک کو کال کریں">Call the clinic</a></div></div>
+<div class="hc"><div><span>🩺</span><span><b>Family medicine</b><small>Everyday health support</small></span></div><div><span>🧒</span><span><b>Child wellness</b><small>Growth, vaccines and check-ups</small></span></div><div><span>❤️</span><span><b>Chronic care</b><small>Diabetes and blood pressure follow-up</small></span></div></div></div></section>
+<section id="services"><div class="w"><div class="eb">OUR SERVICES</div><h2 data-u="ہر عمر کے لیے علاج">Care for every chapter of life.</h2><div class="sg" id="sg"></div></div></section>
+<section class="alt" id="doctors"><div class="w"><div class="eb">MEET THE TEAM</div><h2 data-u="ہمارے ڈاکٹرز">Our doctors</h2><div class="dg" id="dg"></div></div></section>
+<section id="book"><div class="w two"><div><div class="eb">YOUR NEXT STEP</div><h2 data-u="اپنی صحت کے لیے وقت نکالیں">Let's make time for your health.</h2>
+<p>Choose a service, doctor and time. Your request opens in WhatsApp with a reference number and our team confirms the slot with you.</p>
+<div class="em"><b>Urgent medical help?</b> Do not use this form for emergencies. Go to the nearest emergency department or call a local emergency number.</div></div>
+<form class="fm" onsubmit="book(event)"><div class="row"><div><label>Full name</label><input id="bn" required></div><div><label>Phone</label><input id="bp" type="tel" required placeholder="03XX-XXXXXXX"></div></div>
+<div class="row"><div><label>Service</label><select id="bs"></select></div><div><label>Doctor</label><select id="bd"></select></div></div>
+<div class="row"><div><label>Date</label><input id="bt" type="date" required></div><div><label>Time</label><select id="bm"><option>9:00 AM</option><option>10:30 AM</option><option>12:00 PM</option><option>2:00 PM</option><option>3:30 PM</option><option>5:00 PM</option></select></div></div>
+<label>Visit type</label><select id="bv"><option>In clinic</option><option>Online consultation</option></select>
+<label>Short note (optional)</label><textarea id="bx" rows="2" placeholder="Please do not write sensitive medical details"></textarea>
+<button class="btn g" style="width:100%;margin-top:14px">Send request on WhatsApp</button><div class="out" id="bo"></div></form></div></section>
+<section class="alt" id="pay"><div class="w"><div class="eb">FEES &amp; PAYMENT</div><h2 data-u="فیس اور ادائیگی">Fees and payment methods</h2>
+<p>Consultation fees are shown on each doctor's card. Pay at the clinic, or pay in advance for online consultations using any method below and send the screenshot on WhatsApp.</p><div class="pg" id="pg"></div></div></section>
+<section id="faq"><div class="w"><div class="eb">GOOD TO KNOW</div><h2 data-u="عام سوالات">Common questions</h2>
+<details><summary>Do I need an appointment?</summary><p>Appointments are recommended so you wait less. Walk-ins are seen when a doctor is free.</p></details>
+<details><summary>Do you offer online consultations?</summary><p>Yes, by video or phone call. Choose Online consultation when booking and pay the fee in advance.</p></details>
+<details><summary>What should I bring?</summary><p>Your previous prescriptions, test reports and a list of medicines you take.</p></details>
+<details><summary>Can I cancel or change my time?</summary><p>Yes. Message us on WhatsApp with your reference number at least 2 hours before your slot.</p></details></div></section>
+<section class="alt" id="contact"><div class="w"><div class="eb">FIND &amp; CONTACT US</div><h2 data-u="ہم سے رابطہ کریں">We're here to help.</h2>
+<div class="vc"><div><span>VISIT THE CLINIC</span><b>Medicare Clinic, Main Road, Your City</b><br><a href="https://www.google.com/maps/search/?api=1&query=Medicare+Clinic" target="_blank" rel="noopener">Open in Google Maps →</a></div><div><span>CALL US</span><b>+92 300 000 0000</b><br><a href="tel:+920000000000">Tap to call →</a></div><div><span>OPENING HOURS</span><b>Mon–Sat · 9 AM – 6 PM</b><br><small>Sunday closed</small></div></div></div></section>
+</main>
+<footer>© <span id="yr"></span> Medicare Family Clinic · Thoughtful care. Clear next steps.</footer>
+<a class="fab" id="fab" href="#book">💬 WhatsApp</a><div class="tt" id="tt"></div>
+<script>
+/* EDIT THESE: WhatsApp number (country code, no + or spaces), services, doctors and fees, payment details */
+const WA="923XXXXXXXXX";
+const PAY=[["JazzCash","📱",[["Account title","YOUR NAME"],["Mobile number","03XX-XXXXXXX"]]],["Easypaisa","📲",[["Account title","YOUR NAME"],["Mobile number","03XX-XXXXXXX"]]],["Bank transfer","🏦",[["Bank","YOUR BANK"],["Account title","YOUR NAME"],["IBAN","PK00XXXX0000000000000000"]]],["At the clinic","💵",[["Accepted","Cash or card at reception"]]]];
+/* emoji, name, Urdu name, description, fee (Rs.) */
+const S=[["🩺","Family Medicine","فیملی میڈیسن","General consultation and ongoing care for adults and families.",1500],["📋","Health Check-up","ہیلتھ چیک اپ","Full check-up with blood pressure, sugar and weight review.",2500],["🧒","Child Wellness","بچوں کی صحت","Growth checks, vaccination advice and common childhood illness.",1500],["❤️","Chronic Care","دائمی بیماریوں کا علاج","Follow-up for diabetes, blood pressure and thyroid.",1800],["🔬","Basic Screening","بنیادی اسکریننگ","Simple screening tests with clear next-step advice.",2000],["💬","Online Consultation","آن لائن مشورہ","Video or phone consultation from home.",1200]];
+/* emoji, name, speciality, qualification, experience, fee, days */
+const D=[["👩‍⚕️","Dr. Ayesha Khan","FAMILY MEDICINE","MBBS, FCPS","12 years","Rs. 1,500","Mon, Wed, Fri"],["👨‍⚕️","Dr. Hamza Ali","INTERNAL MEDICINE","MBBS, FCPS","9 years","Rs. 1,800","Tue, Thu, Sat"],["👩‍⚕️","Dr. Sara Ahmed","CHILD SPECIALIST","MBBS, DCH","8 years","Rs. 1,500","Mon–Sat"]];
+const $=id=>document.getElementById(id);let lang="en";const U=()=>lang=="ur";
+$("sg").innerHTML=S.map(s=>`<div class="sc"><div class="ic">${s[0]}</div><h3 class="sn" data-e="${s[1]}" data-u="${s[2]}">${s[1]}</h3><p>${s[3]}</p><span class="fee">Rs. ${s[4].toLocaleString()}</span></div>`).join("");
+$("dg").innerHTML=D.map(d=>`<div class="dc"><div class="av">${d[0]}</div><small>${d[2]}</small><h3>${d[1]}</h3><p>${d[3]} · ${d[4]} experience</p><p>Available: ${d[6]}</p><span class="fee">${d[5]}</span></div>`).join("");
+$("bs").innerHTML=S.map(s=>`<option>${s[1]}</option>`).join("");$("bd").innerHTML="<option>Any available doctor</option>"+D.map(d=>`<option>${d[1]}</option>`).join("");
+$("pg").innerHTML=PAY.map(p=>`<div class="pc"><h3>${p[1]} ${p[0]}</h3>${p[2].map(l=>`<div class="pr"><span>${l[0]}</span><code>${l[1]}</code>${p[0]=="At the clinic"?"":`<button class="cp" onclick="cp('${l[1]}')">Copy</button>`}</div>`).join("")}</div>`).join("");
+function tt(m){const e=$("tt");e.textContent=m;e.style.display="block";setTimeout(()=>e.style.display="none",2800)}
+function cp(t){try{navigator.clipboard.writeText(t).then(()=>tt("Copied")).catch(()=>tt("Select and copy manually"))}catch(e){tt("Select and copy manually")}}
+function send(msg,out){if(/X/.test(WA)){const o=$(out);o.style.display="block";o.textContent="Demo mode. Add your WhatsApp number in the code and this message opens in WhatsApp:\n\n"+msg;return}window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank")}
+function book(e){e.preventDefault();const r="MC-"+Math.floor(10000+Math.random()*90000);send("Appointment request "+r+"\nName: "+$("bn").value+"\nPhone: "+$("bp").value+"\nService: "+$("bs").value+"\nDoctor: "+$("bd").value+"\nDate: "+$("bt").value+"\nTime: "+$("bm").value+"\nVisit: "+$("bv").value+($("bx").value?"\nNote: "+$("bx").value:""),"bo")}
+function setLang(){lang=U()?"en":"ur";document.documentElement.dir=U()?"rtl":"ltr";document.querySelectorAll("[data-u]").forEach(e=>{if(!e.dataset.e)e.dataset.e=e.innerHTML;e.innerHTML=U()?e.dataset.u:e.dataset.e});$("lg").textContent=U()?"English":"اردو";$("fab").textContent=U()?"💬 واٹس ایپ":"💬 WhatsApp"}
+$("bt").min=new Date().toISOString().slice(0,10);$("yr").textContent=new Date().getFullYear();
+$("fab").onclick=e=>{if(!/X/.test(WA)){e.preventDefault();window.open("https://wa.me/"+WA,"_blank")}};
+</script></body></html>
