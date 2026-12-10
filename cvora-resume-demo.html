@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CVora | Resume &amp; CV Builder</title>
+<style>
+:root{--ink:#18202e;--mu:#6b7385;--ln:#e3e6ee;--bg:#f4f5f9;--pr:#4f46e5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:14px}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 16px;background:#fff;border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:5}
+.bar b{font:800 20px Georgia,serif;margin-right:6px}.bar b i{color:var(--pr);font-style:normal}.sp{flex:1}#st{font-size:11px;color:var(--mu)}
+.bar button,.bar .b,.tl button{border:1px solid var(--ln);background:#fff;border-radius:8px;padding:7px 12px;font-size:12px;font-weight:600}.bar .pr{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bar select{border:1px solid var(--ln);border-radius:8px;padding:7px;background:#fff;max-width:170px}
+main{display:grid;grid-template-columns:420px 1fr;gap:20px;padding:20px;max-width:1300px;margin:auto}
+form{background:#fff;border:1px solid var(--ln);border-radius:14px;padding:18px;align-self:start}
+h2{font-size:12px;letter-spacing:.12em;color:var(--pr);margin:20px 0 8px}h2:first-child{margin-top:0}
+label{display:block;font-size:12px;font-weight:600;margin:9px 0 3px;color:#3b4354}
+input,select,textarea{width:100%;border:1px solid var(--ln);border-radius:8px;padding:8px 10px;background:#fff}textarea{resize:vertical}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.ec{border:1px solid var(--ln);border-radius:10px;padding:10px;margin:8px 0;background:#fafbfd}.ec .h{display:flex;justify-content:space-between;font-weight:700;font-size:12px}
+.x{border:0;background:#fde8e8;color:#b42318;border-radius:50%;width:24px;height:24px}.add{width:100%;border:1px dashed #b9bfd0;background:#fff;border-radius:8px;padding:8px;font-weight:700;color:var(--pr)}
+.pg{height:6px;background:#e9ebf2;border-radius:6px;overflow:hidden;margin:6px 0 4px}.pg div{height:100%;background:var(--pr);width:0}.sm{font-size:11px;color:var(--mu)}
+.ai{float:right;border:0;background:#eef0ff;color:var(--pr);border-radius:20px;padding:4px 10px;font-weight:700;font-size:11px}
+.pv{min-width:0}.tl{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-bottom:12px}.tl div{flex:1;min-width:110px}.tl label{margin:0 0 3px}.tl input[type=color]{padding:2px;height:34px}
+#paper{background:#fff;width:100%;max-width:794px;min-height:900px;margin:auto;box-shadow:0 10px 40px #1c24391a;padding:38px;font-size:12.5px;line-height:1.55;color:#222}
+#paper[dir=rtl]{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Segoe UI",Tahoma,serif;line-height:1.9}
+.hd{display:flex;align-items:center;gap:16px;padding-bottom:14px}.hd>div:nth-child(1):not(img){flex:1}.hd img{width:84px;height:84px;border-radius:50%;object-fit:cover}
+.hd div:first-of-type{flex:1}h1{margin:0;font-size:28px;line-height:1.15}.rl{color:var(--ac);font-weight:700;margin-top:2px}.ct{font-size:11.5px;color:#555;text-align:end}
+#paper section{margin-top:14px}#paper h3{font-size:11px;letter-spacing:.14em;margin:0 0 6px;color:var(--ac)}#paper p{margin:0}
+.en{margin-bottom:8px}.eh{display:flex;justify-content:space-between;gap:10px}.eh span{color:#777;font-size:11.5px;white-space:nowrap}.en i{color:#555}.en p{margin-top:2px}
+.classic{font-family:Georgia,serif}.classic .hd{border-bottom:2px solid var(--ac)}.classic h3{border-bottom:1px solid #ddd;padding-bottom:3px}
+.modern .hd{background:var(--ac);color:#fff;margin:-38px -38px 0;padding:26px 38px}.modern .rl,.modern .ct{color:#fff}.modern h3{border-inline-start:4px solid var(--ac);padding-inline-start:8px;color:#222}
+.minimal h1{font-weight:300;letter-spacing:.02em}.minimal .hd{border-bottom:1px solid #ddd}.minimal h3{color:#888;font-weight:600}.minimal .rl{font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:5px}.tags span{background:#f0f1f6;border-radius:12px;padding:2px 9px;font-size:11.5px}
+.tip{background:#fff;border:1px solid var(--ln);border-radius:12px;padding:14px;margin:16px auto 0;max-width:794px;font-size:12.5px;color:#3b4354}.tip b{display:block;margin-bottom:4px}
+.tt{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:20px;padding:10px 16px;font-size:12px;display:none;z-index:9}
+@media(max-width:900px){main{grid-template-columns:1fr;padding:12px}#paper{padding:22px}.modern .hd{margin:-22px -22px 0;padding:20px 22px}}
+@media print{body{background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}.no-print{display:none!important}main{display:block;padding:0}#paper{box-shadow:none;max-width:none;width:210mm;min-height:297mm;margin:0}@page{size:A4;margin:0}}
+</style></head><body>
+<div class="bar no-print"><b>CV<i>ora</i></b><select id="rs" title="Your resumes"></select><button id="nw">+ New</button><button id="dl">Delete</button><span class="sp"></span><span id="st"></span><button id="ex">Export file</button><label class="b" style="margin:0">Import<input type="file" id="im" accept=".json" hidden></label><button class="pr" id="pdf">Save as PDF</button></div>
+<main><form id="f" class="no-print" onsubmit="return false"></form>
+<section class="pv"><div class="tl no-print"><div><label>Template</label><select id="tp"><option value="classic">Classic</option><option value="modern">Modern</option><option value="minimal">Minimal</option></select></div><div><label>Colour</label><input type="color" id="co"></div><div><label>Language / direction</label><select id="di"><option value="ltr">English (left to right)</option><option value="rtl">اردو (right to left)</option></select></div></div>
+<article id="paper" class="classic"></article>
+<div class="tip no-print"><b>To save as PDF</b>Tap “Save as PDF”, choose “Save as PDF” as the printer, set margins to None and turn on Background graphics. Tip: use numbers in your achievements, like “increased sales by 28%”.</div></section></main>
+<div class="tt" id="tt"></div>
+<script>
+const $=id=>document.getElementById(id),E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const TT={en:["PROFILE","EXPERIENCE","EDUCATION","SKILLS","LANGUAGES","CERTIFICATES","PROJECTS"],ur:["تعارف","تجربہ","تعلیم","مہارتیں","زبانیں","سرٹیفکیٹس","پراجیکٹس"]};
+const FL=[["name","Full name"],["role","Professional title"],["loc","Location"],["email","Email"],["phone","Phone"],["web","LinkedIn / Portfolio"]];
+const TA=[["summary","Professional summary",3],["skills","Skills (separate with commas)",2],["langs","Languages (separate with commas)",1],["certs","Certificates (one per line)",2],["projects","Projects (one per line)",3]];
+const SAMPLE={name:"Alex Morgan",role:"Product Designer",loc:"Lahore, Pakistan",email:"alex.morgan@email.com",phone:"+92 300 1234567",web:"linkedin.com/in/alexmorgan",photo:"",tpl:"classic",color:"#4f46e5",dir:"ltr",
+summary:"Creative product designer with 4+ years of experience turning complex problems into simple digital experiences.",skills:"Product design, UX research, Figma, Prototyping, Design systems",langs:"English (fluent), Urdu (native)",certs:"Google UX Design Certificate",projects:"Online ordering app redesign, +32% completed orders",
+exp:[{a:"Senior Product Designer",b:"Northstar Digital",d:"2022 — Present",c:"Led design for a customer platform used by 25K+ people. Improved onboarding completion by 32%."}],edu:[{a:"B.A. in Graphic Design",b:"National College of Arts",d:"2016 — 2020",c:""}]};
+let L=[],cur=0,tm;
+const D=()=>L[cur].d,mk=(d,t)=>({id:Date.now()+Math.random(),t:t||"My resume",d:JSON.parse(JSON.stringify(d))});
+function toast(m){const e=$("tt");e.textContent=m;e.style.display="block";clearTimeout(tm);tm=setTimeout(()=>e.style.display="none",2600)}
+function ld(){try{L=JSON.parse(localStorage.getItem("cvora_list"))||[];cur=+localStorage.getItem("cvora_cur")||0}catch(e){L=[]}if(!L.length)L=[mk(SAMPLE,"Sample resume")];if(cur>=L.length)cur=0}
+function sv(){try{localStorage.setItem("cvora_list",JSON.stringify(L));localStorage.setItem("cvora_cur",cur);$("st").textContent="● Saved on this device"}catch(e){$("st").textContent="● Not saved (storage blocked)"}}
+function rsel(){$("rs").innerHTML=L.map((r,i)=>`<option value="${i}"${i==cur?" selected":""}>${E(r.t)}</option>`).join("")}
+function ents(k,lab){return D()[k].map((x,i)=>`<div class="ec"><div class="h"><span>${lab} ${i+1}</span><button type="button" class="x" data-r="${k}" data-i="${i}">×</button></div><div class="g2"><div><label>${k=="exp"?"Job title":"Degree"}</label><input data-t="${k}" data-i="${i}" data-f="a" value="${E(x.a)}"></div><div><label>${k=="exp"?"Company":"School"}</label><input data-t="${k}" data-i="${i}" data-f="b" value="${E(x.b)}"></div></div><label>Dates</label><input data-t="${k}" data-i="${i}" data-f="d" value="${E(x.d)}" placeholder="2022 — Present"><label>Details</label><textarea rows="2" data-t="${k}" data-i="${i}" data-f="c">${E(x.c)}</textarea></div>`).join("")}
+function form(){const d=D();$("f").innerHTML=`<div class="sm" id="pc"></div><div class="pg"><div id="pb"></div></div><label>Resume name (for your list)</label><input id="rn" value="${E(L[cur].t)}">
+<h2>PERSONAL DETAILS</h2><label>Profile photo (optional)</label><input type="file" id="ph" accept="image/*">${d.photo?'<button type="button" class="add" id="rp" style="margin-top:6px">Remove photo</button>':""}${FL.map(f=>`<label>${f[1]}</label><input data-k="${f[0]}" value="${E(d[f[0]])}">`).join("")}
+<h2>SUMMARY <button type="button" class="ai" id="ai">✦ Writing helper</button></h2><textarea rows="3" data-k="summary">${E(d.summary)}</textarea>
+<h2>EXPERIENCE</h2>${ents("exp","Experience")}<button type="button" class="add" data-a="exp">＋ Add experience</button>
+<h2>EDUCATION</h2>${ents("edu","Education")}<button type="button" class="add" data-a="edu">＋ Add education</button>
+<h2>MORE SECTIONS</h2>${TA.slice(1).map(f=>`<label>${f[1]}</label><textarea rows="${f[2]}" data-k="${f[0]}">${E(d[f[0]])}</textarea>`).join("")}<p class="sm">Your resume is saved in this browser only. Use Export file to keep a backup.</p>`;
+$("tp").value=d.tpl;$("co").value=d.color;$("di").value=d.dir}
+function pv(){const d=D(),p=$("paper"),t=TT[d.dir=="rtl"?"ur":"en"],cs=s=>(s||"").split(",").map(x=>x.trim()).filter(Boolean),ls=s=>(s||"").split("\n").map(x=>x.trim()).filter(Boolean);
+p.className=d.tpl;p.dir=d.dir;p.style.setProperty("--ac",d.color);
+const en=a=>a.map(x=>`<div class="en"><div class="eh"><b>${E(x.a)}</b><span>${E(x.d)}</span></div><i>${E(x.b)}</i>${x.c?`<p>${E(x.c)}</p>`:""}</div>`).join(""),tg=a=>a.length?`<div class="tags">${a.map(x=>`<span>${E(x)}</span>`).join("")}</div>`:"",sec=(i,h)=>h?`<section><h3>${t[i]}</h3>${h}</section>`:"";
+p.innerHTML=`<div class="hd">${d.photo?`<img src="${E(d.photo)}" alt="">`:""}<div><h1>${E(d.name)||"Your Name"}</h1><div class="rl">${E(d.role)}</div></div><div class="ct">${[d.loc,d.email,d.phone,d.web].filter(Boolean).map(E).join("<br>")}</div></div>`+sec(0,d.summary&&`<p>${E(d.summary)}</p>`)+sec(1,en(d.exp))+sec(2,en(d.edu))+sec(3,tg(cs(d.skills)))+sec(4,tg(cs(d.langs)))+sec(5,ls(d.certs).map(x=>`<p>${E(x)}</p>`).join(""))+sec(6,ls(d.projects).map(x=>`<p>• ${E(x)}</p>`).join(""));
+const k=["name","role","loc","email","phone","web","summary","skills","langs","certs","projects"],n=k.filter(x=>(d[x]||"").trim()).length+(d.exp.length?1:0)+(d.edu.length?1:0),pc=Math.round(n/(k.length+2)*100);
+if($("pc")){$("pc").textContent="Resume completeness: "+pc+"%";$("pb").style.width=pc+"%"}sv()}
+$("f").addEventListener("input",e=>{const t=e.target,d=D();if(t.id=="rn"){L[cur].t=t.value||"My resume";rsel();sv();return}if(t.dataset.k)d[t.dataset.k]=t.value;else if(t.dataset.t)d[t.dataset.t][+t.dataset.i][t.dataset.f]=t.value;pv()});
+$("f").addEventListener("click",e=>{const b=e.target.closest("button"),d=D();if(!b)return;if(b.dataset.r){d[b.dataset.r].splice(+b.dataset.i,1);form();pv()}else if(b.dataset.a){d[b.dataset.a].push({a:"",b:"",d:"",c:""});form();pv()}else if(b.id=="rp"){d.photo="";form();pv()}else if(b.id=="ai"){help()}});
+$("f").addEventListener("change",e=>{if(e.target.id!="ph"||!e.target.files[0])return;const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const c=document.createElement("canvas"),s=Math.min(1,240/Math.max(im.width,im.height));c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);D().photo=c.toDataURL("image/jpeg",.8);form();pv()};im.onerror=()=>toast("Could not read that image");im.src=r.result};r.readAsDataURL(e.target.files[0])});
+function help(){const d=D(),cs=(d.skills||"").split(",").map(x=>x.trim()).filter(Boolean).slice(0,3).join(", ")||"problem-solving and teamwork";
+if(!(d.summary||"").trim())d.summary=(d.role||"Professional")+" skilled in "+cs+". Focused on delivering reliable, high-quality work and learning quickly.";else{let s=d.summary.trim().replace(/\s+/g," ");s=s[0].toUpperCase()+s.slice(1);if(!/[.!?]$/.test(s))s+=".";d.summary=s}
+form();pv();toast("Summary tidied. Add numbers and results to make it stronger.")}
+$("tp").onchange=e=>{D().tpl=e.target.value;pv()};$("co").oninput=e=>{D().color=e.target.value;pv()};$("di").onchange=e=>{D().dir=e.target.value;pv()};
+$("rs").onchange=e=>{cur=+e.target.value;form();pv()};
+$("nw").onclick=()=>{L.push(mk({...SAMPLE,name:"",role:"",loc:"",email:"",phone:"",web:"",summary:"",skills:"",langs:"",certs:"",projects:"",exp:[],edu:[]},"Resume "+(L.length+1)));cur=L.length-1;rsel();form();pv();toast("New blank resume created")};
+$("dl").onclick=()=>{if(L.length<2){toast("Keep at least one resume");return}if($("dl").dataset.s!=cur){$("dl").dataset.s=cur;$("dl").textContent="Tap again to confirm";setTimeout(()=>{$("dl").textContent="Delete";delete $("dl").dataset.s},3000);return}L.splice(cur,1);cur=0;$("dl").textContent="Delete";delete $("dl").dataset.s;rsel();form();pv()};
+$("ex").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(L[cur])],{type:"application/json"}));a.download=(L[cur].t||"resume").replace(/\W+/g,"-")+".json";a.click()};
+$("im").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(!o.d||!o.d.exp)throw 0;L.push(mk(o.d,o.t));cur=L.length-1;rsel();form();pv();toast("Resume imported")}catch(x){toast("That file is not a CVora resume")}};r.readAsText(f)};
+$("pdf").onclick=()=>window.print();
+ld();rsel();form();pv();
+</script></body></html>
