@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOLENNE — Botanical Skin Rituals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#26312b;--olive:#68765b;--sage:#dce2d2;--blush:#e8c9bb;--cream:#f7f3ec;--white:#fffdf9;--muted:#858a7f;--line:#e8e3d9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{text-decoration:none;color:inherit}button,input,select{font:inherit}.wrap{width:min(1160px,91%);margin:auto}
+.announcement{background:var(--ink);color:#f6f1e8;text-align:center;padding:10px;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+header{background:var(--cream);position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{font:600 26px 'Playfair Display',serif;letter-spacing:3px}.logo span{color:var(--olive)}.links{display:flex;gap:28px;font-size:10px;letter-spacing:1.4px;text-transform:uppercase}.nav-right{display:flex;gap:16px;align-items:center;font-size:11px}.menu{display:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:600px;background:var(--sage)}.hero-copy{padding:90px max(8%,calc((100vw - 1160px)/2));padding-right:7%;display:flex;flex-direction:column;justify-content:center}.eyebrow{font-size:9px;letter-spacing:2.8px;text-transform:uppercase;color:var(--olive);font-weight:700}.hero h1{font:500 clamp(48px,6vw,78px)/1.04 'Playfair Display',serif;margin:20px 0}.hero h1 em{color:var(--olive);font-weight:500}.hero p{font-size:13px;line-height:1.9;color:#687168;max-width:410px}.actions{display:flex;gap:12px;margin-top:28px;align-items:center}.btn{display:inline-block;border:0;background:var(--ink);color:white;padding:15px 22px;font-size:9px;letter-spacing:1.7px;text-transform:uppercase;cursor:pointer}.btn.light{background:transparent;color:var(--ink);border:1px solid #8b9686}.hero-image{min-height:600px;background:url('https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1400&q=85') center/cover;position:relative}.image-note{position:absolute;bottom:26px;left:26px;background:#fffdf9e8;padding:15px 20px;font:italic 16px 'Playfair Display',serif}
+.promise{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);background:var(--white)}.promise div{text-align:center;padding:24px 10px;border-right:1px solid var(--line);font-size:10px;letter-spacing:1.3px;text-transform:uppercase}.promise div:last-child{border:0}.promise span{color:var(--olive);font-size:16px;margin-right:9px}
+.section{padding:90px 0}.head{text-align:center;margin-bottom:40px}.head h2{font:500 clamp(36px,4vw,51px) 'Playfair Display',serif;margin:12px 0}.head p{font-size:12px;color:var(--muted);line-height:1.8;max-width:470px;margin:0 auto}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:var(--white);position:relative}.product-img{height:300px;overflow:hidden;background:#e9e7df;position:relative}.product-img img{width:100%;height:100%;object-fit:cover;transition:.5s}.product:hover img{transform:scale(1.04)}.product-label{position:absolute;top:15px;left:15px;background:var(--sage);padding:8px 10px;font-size:8px;letter-spacing:1.3px;text-transform:uppercase}.product-info{padding:20px}.product-info h3{font:500 23px 'Playfair Display',serif;margin:0 0 7px}.product-info p{font-size:11px;color:var(--muted);margin:0 0 16px}.product-bottom{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px}.price{font-size:13px;font-weight:700}.addcart{border:1px solid var(--line);background:transparent;padding:9px 12px;font-size:9px;letter-spacing:1px;text-transform:uppercase;cursor:pointer}.ritual{background:#e9d5c9;display:grid;grid-template-columns:1fr 1fr;min-height:490px}.ritual-img{background:url('https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1200&q=85') center/cover}.ritual-copy{padding:75px 10%;display:flex;flex-direction:column;justify-content:center}.ritual h2{font:500 46px/1.1 'Playfair Display',serif;margin:15px 0}.ritual p{font-size:12px;line-height:1.9;color:#6e7168;max-width:400px}.ritual .btn{align-self:flex-start;margin-top:18px}
+.reviews{background:var(--white);text-align:center;padding:80px 0}.quote{font:italic 28px/1.5 'Playfair Display',serif;max-width:740px;margin:20px auto}.stars{color:#a58b5a;letter-spacing:4px}.reviewer{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.newsletter{background:var(--olive);color:white;padding:65px 0;text-align:center}.newsletter h2{font:500 38px 'Playfair Display',serif;margin:0 0 10px}.newsletter p{font-size:11px;color:#e4e9dc}.signup{display:flex;max-width:450px;margin:24px auto 0}.signup input{flex:1;min-width:0;padding:14px;border:0;background:#f8f6f0;outline:none;font-size:11px}.signup button{border:0;background:var(--ink);color:white;padding:0 18px;font-size:9px;letter-spacing:1px;text-transform:uppercase;cursor:pointer}
+footer{background:var(--ink);color:#f7f3ec;padding:50px 0 22px}.foot{display:flex;justify-content:space-between;gap:25px}.foot p{font-size:11px;line-height:1.8;color:#bdc4b8;max-width:280px}.footlinks{display:flex;gap:22px;font-size:10px;color:#d9dfd5}.copy{border-top:1px solid #ffffff25;margin-top:35px;padding-top:20px;color:#aeb7aa;font-size:9px}
+.cart-count{background:var(--blush);padding:3px 7px;border-radius:50%;font-size:9px;margin-left:3px}.toast{position:fixed;bottom:20px;right:20px;background:var(--ink);color:white;padding:14px 18px;font-size:11px;display:none;z-index:20}
+@media(max-width:760px){.links{display:none}.menu{display:block}.hero{grid-template-columns:1fr}.hero-copy{padding:70px 7%}.hero-image{min-height:430px}.promise{grid-template-columns:1fr}.promise div{border-right:0;border-bottom:1px solid var(--line);padding:16px}.products{grid-template-columns:1fr 1fr}.product-img{height:240px}.ritual{grid-template-columns:1fr}.ritual-img{min-height:330px}.ritual-copy{padding:55px 8%}.section{padding:65px 0}.foot{display:block}.footlinks{margin-top:25px;flex-wrap:wrap}}
+@media(max-width:480px){.products{grid-template-columns:1fr}.product-img{height:310px}.nav-right{font-size:9px}.logo{font-size:22px}.hero h1{font-size:52px}.quote{font-size:23px}.signup{width:92%}}
+
+.listing-area{background:var(--sage);padding:82px 0}
+.listing-card{max-width:850px;margin:0 auto;background:var(--white);padding:32px}
+.listing-card h2{font:500 40px 'Playfair Display',serif;margin:12px 0}
+.listing-card>p{font-size:12px;line-height:1.8;color:var(--muted);margin-bottom:25px}
+.listing-form{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.listing-form input,.listing-form textarea,.listing-form select{width:100%;padding:14px;border:1px solid var(--line);background:#fffdf9;outline:none;font-size:11px;color:var(--ink)}
+.listing-form textarea{grid-column:1/-1;min-height:90px;resize:vertical}
+.listing-form .wide{grid-column:1/-1}
+.listing-form button{justify-self:start}
+.listing-note{font-size:10px!important;color:var(--muted);margin:14px 0 0!important}
+@media(max-width:480px){.listing-form{grid-template-columns:1fr}.listing-form textarea,.listing-form .wide{grid-column:auto}.listing-card{padding:22px}}
+
+</style>
+</head>
+<body>
+<div class="announcement">A softer ritual for everyday skin · complimentary shipping over $60</div>
+<header><div class="wrap nav"><a class="logo" href="#">SOLENNE<span>.</span></a><nav class="links"><a href="#shop">Shop</a><a href="#ritual">Our ritual</a><a href="#add-product">Add product</a><a href="#journal">Journal</a><a href="#contact">Contact</a></nav><div class="nav-right"><a href="#shop">SHOP NOW</a><span>Bag <b class="cart-count" id="cartCount">0</b></span><span class="menu">☰</span></div></div></header>
+<section class="hero"><div class="hero-copy"><div class="eyebrow">Botanical skincare · made with intention</div><h1>Let your skin<br><em>exhale.</em></h1><p>Thoughtful formulas, gentle textures and plant-inspired ingredients come together in a daily ritual that feels as good as it looks.</p><div class="actions"><a class="btn" href="#shop">Explore the collection</a><a class="btn light" href="#ritual">Our philosophy ↗</a></div></div><div class="hero-image"><div class="image-note">A little more care, every day.</div></div></section>
+<div class="promise"><div><span>✳</span> Thoughtful ingredients</div><div><span>❋</span> Gentle daily rituals</div><div><span>◌</span> Made for all skin stories</div></div>
+<section class="section wrap" id="shop"><div class="head"><div class="eyebrow">The essentials / 01</div><h2>Your everyday favourites.</h2><p>Simple, considered skincare for a routine that feels calm, nourishing and entirely your own.</p></div><div class="products" id="productGrid">
+<article class="product"><div class="product-img"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=80" alt="Botanical face serum"><span class="product-label">Bestseller</span></div><div class="product-info"><h3>Glow Drops</h3><p>Botanical facial serum · 30 ml</p><div class="product-bottom"><span class="price">$28.00</span><button class="addcart" onclick="addToBag('Glow Drops')">Add to bag +</button></div></div></article>
+<article class="product"><div class="product-img"><img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=80" alt="Skincare cream jar"><span class="product-label">Daily ritual</span></div><div class="product-info"><h3>Cloud Cream</h3><p>Comforting daily moisturiser · 50 ml</p><div class="product-bottom"><span class="price">$32.00</span><button class="addcart" onclick="addToBag('Cloud Cream')">Add to bag +</button></div></div></article>
+<article class="product"><div class="product-img"><img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=900&q=80" alt="Skincare cleanser"><span class="product-label">Gentle care</span></div><div class="product-info"><h3>Soft Wash</h3><p>Gentle daily cleanser · 150 ml</p><div class="product-bottom"><span class="price">$22.00</span><button class="addcart" onclick="addToBag('Soft Wash')">Add to bag +</button></div></div></article>
+</div></section>
+<section class="ritual" id="ritual"><div class="ritual-img"></div><div class="ritual-copy"><div class="eyebrow">Less rush, more ritual / 02</div><h2>Make room<br>for your glow.</h2><p>Skincare is not a race to perfect. It is a small daily moment to pause, reconnect and give your skin the care it deserves. We keep our approach simple: considered essentials, comforting textures and a little joy in the everyday.</p><a href="#journal" class="btn">Read our story</a></div></section>
+
+<section class="listing-area" id="add-product"><div class="wrap"><div class="listing-card">
+<div class="eyebrow">Grow your collection / 02</div>
+<h2>Add a new product.</h2>
+<p>Enter product details below and add a new product card to the Solenne collection preview.</p>
+<form class="listing-form" id="productForm">
+<input id="newName" required maxlength="55" placeholder="Product name">
+<input id="newPrice" required type="number" min="0.01" step="0.01" placeholder="Price (USD)">
+<input id="newCategory" required placeholder="Product type e.g. Face serum">
+<input id="newSize" placeholder="Size e.g. 30 ml">
+<input class="wide" id="newImage" type="url" placeholder="Product image URL (optional)">
+<textarea id="newDescription" required maxlength="140" placeholder="Short product description"></textarea>
+<button class="btn wide" type="submit">＋ Add product listing</button>
+</form>
+<p class="listing-note">Demo feature: new cards appear on this page only. They are not saved to an online product database.</p>
+</div></div></section>
+
+<section class="reviews" id="journal"><div class="wrap"><div class="eyebrow">Kind words / 03</div><div class="stars">★★★★★</div><p class="quote">“The whole routine feels like a deep breath. Beautiful textures, thoughtful details and no unnecessary fuss.”</p><div class="reviewer">A happy customer · Community notes</div></div></section>
+<section class="newsletter" id="contact"><div class="wrap"><div class="eyebrow" style="color:#e5e9d9">A note from Solenne</div><h2>Good things, gently delivered.</h2><p>Join our list for new rituals, thoughtful tips and first access to launches.</p><form class="signup" onsubmit="event.preventDefault();document.getElementById('toast').textContent='Thank you — this demo signup is not connected to an email service.';showToast()"><input type="email" required placeholder="Your email address"><button type="submit">Join us ↗</button></form></div></section>
+<footer><div class="wrap"><div class="foot"><div><a class="logo" href="#">SOLENNE<span>.</span></a><p>Thoughtful botanical skincare for slower, softer everyday rituals.</p></div><div class="footlinks"><a href="#shop">Shop</a><a href="#ritual">Our ritual</a><a href="#add-product">Add product</a><a href="#journal">Journal</a><a href="mailto:hello@example.com">Contact</a></div></div><div class="copy">© 2026 SOLENNE. Demo website template. Replace sample content and product details before publishing.</div></div></footer>
+<div class="toast" id="toast"></div>
+<script>
+let bag=0;function addToBag(name){bag++;document.getElementById('cartCount').textContent=bag;document.getElementById('toast').textContent=name+' added to your demo bag.';showToast()}
+function showToast(){const t=document.getElementById('toast');t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2600)}
+
+document.getElementById('productForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('newName').value.trim();
+ const price=Number(document.getElementById('newPrice').value);
+ const category=document.getElementById('newCategory').value.trim();
+ const size=document.getElementById('newSize').value.trim();
+ const imageUrl=document.getElementById('newImage').value.trim();
+ const description=document.getElementById('newDescription').value.trim();
+ const card=document.createElement('article');card.className='product';
+ const pic=document.createElement('div');pic.className='product-img';
+ const img=document.createElement('img');img.src=imageUrl||'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=80';img.alt=name;
+ const label=document.createElement('span');label.className='product-label';label.textContent='New arrival';pic.append(img,label);
+ const info=document.createElement('div');info.className='product-info';
+ const h=document.createElement('h3');h.textContent=name;
+ const p=document.createElement('p');p.textContent=category+(size?' · '+size:'')+' — '+description;
+ const bottom=document.createElement('div');bottom.className='product-bottom';
+ const cost=document.createElement('span');cost.className='price';cost.textContent='$'+price.toFixed(2);
+ const add=document.createElement('button');add.className='addcart';add.type='button';add.textContent='Add to bag +';add.addEventListener('click',()=>addToBag(name));
+ bottom.append(cost,add);info.append(h,p,bottom);card.append(pic,info);
+ document.getElementById('productGrid').prepend(card);
+ this.reset();document.getElementById('shop').scrollIntoView({behavior:'smooth'});
+ document.getElementById('toast').textContent=name+' product listing added to this page preview.';showToast();
+});
+
+</script>
+</body></html>
