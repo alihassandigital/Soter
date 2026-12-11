@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hassan Digital Store</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f6f6f6;color:#111}
+header{background:#111;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}
+header b{font-size:20px;letter-spacing:1px}
+header a{color:#fff;text-decoration:none;font-size:14px}
+.hero{background:#111;color:#fff;text-align:center;padding:50px 20px}
+.hero h1{font-size:32px;margin-bottom:10px}
+.hero p{color:#ccc;margin-bottom:20px}
+.hero a{background:#fff;color:#111;padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:bold;display:inline-block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:20px}
+.card{background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.card img{width:100%;height:140px;object-fit:cover;background:#ddd}
+.card div{padding:12px}
+.card h3{font-size:16px}
+.card p{font-size:13px;color:#666;margin:5px 0}
+.price{font-weight:bold;font-size:16px}
+.btn{display:block;text-align:center;background:#111;color:#fff;padding:10px;border-radius:10px;text-decoration:none;margin-top:10px}
+footer{text-align:center;padding:20px;color:#777;font-size:13px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr 1fr 1fr}}
+</style>
+</head>
+<body>
+<header><b>HASSAN DIGITAL STORE</b><a href="#">Cart (0)</a></header>
+<div class="hero">
+<h1>Premium Digital Products</h1>
+<p>Beautiful Websites & Templates - Ready To Use</p>
+<a href="#products">Browse Products</a>
+</div>
+<div class="grid" id="products">
+<div class="card"><img src="https://picsum.photos/400/250?random=1"><div><h3>SOLENNE</h3><p>Botanical Skincare Store</p><div class="price">$29.00</div><a class="btn" href="#">View Product</a></div></div>
+<div class="card"><img src="https://picsum.photos/400/250?random=2"><div><h3>SAFFRON TABLE</h3><p>Restaurant Website</p><div class="price">$19.00</div><a class="btn" href="#">View Product</a></div></div>
+<div class="card"><img src="https://picsum.photos/400/250?random=3"><div><h3>VELOURA</h3><p>Fashion Store</p><div class="price">$24.00</div><a class="btn" href="#">View Product</a></div></div>
+<div class="card"><img src="https://picsum.photos/400/250?random=4"><div><h3>KINETIC</h3><p>Gym & Fitness</p><div class="price">$22.00</div><a class="btn" href="#">View Product</a></div></div>
+<div class="card"><img src="https://picsum.photos/400/250?random=5"><div><h3>LUMIERE</h3><p>Beauty & Salon</p><div class="price">$25.00</div><a class="btn" href="#">View Product</a></div></div>
+<div class="card"><img src="https://picsum.photos/400/250?random=6"><div><h3>ATLAS</h3><p>Travel Agency</p><div class="price">$27.00</div><a class="btn" href="#">View Product</a></div></div>
+<div class="card"><img src="https://picsum.photos/400/250?random=7"><div><h3>NOVA</h3><p>Tech Store</p><div class="price">$21.00</div><a class="btn" href="#">View Product</a></div></div>
+<div class="card"><img src="https://picsum.photos/400/250?random=8"><div><h3>PAW</h3><p>Pet Shop</p><div class="price">$18.00</div><a class="btn" href="#">View Product</a></div></div>
+</div>
+<footer>© 2026 Hassan Digital Store - All Rights Reserved</footer>
+</body>
+</html>
